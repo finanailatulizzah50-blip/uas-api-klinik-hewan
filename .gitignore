@@ -1,0 +1,16 @@
+.env
+/config/.env
+/vendor/
+/node_modules/
+*.zip
+*.log
+.env
+.env.*
+!.env.example
+config/.env
+config/.env.*
+!.env.example
+!.config.example
+vendor/
+node_modules/
+.git/
